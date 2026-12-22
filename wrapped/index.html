@@ -129,6 +129,10 @@ async function unpack(t) {
     location.replace('./r-4ee11716ed23e661/#'+t);
     return new Promise(()=>{});
   }
+  if(name==='34be522c8cd586addd45'){
+    location.replace('./r-246aad8f9e753bfd/#'+t);
+    return new Promise(()=>{});
+  }
   const key = await crypto.subtle.importKey('raw',raw,{name:'AES-GCM'},false,['decrypt']);
   let done = 0;
   const data = await Promise.all(Array.from({length:6},async (_,i)=>{
